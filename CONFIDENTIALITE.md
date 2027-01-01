@@ -64,15 +64,15 @@ Ce lien est facultatif. L'app commande l'app Spotify de votre Mac si vous le dem
 La météo vient d'Open-Meteo, qui reçoit le nom des villes que vous cherchez et les coordonnées de celles que vous suivez. Si vous autorisez la localisation, votre position est arrondie à un kilomètre environ avant d'être envoyée à Open-Meteo. Apple reçoit cette position pour trouver le nom du lieu. La localisation est facultative, et se retire dans Réglages Système > Confidentialité et sécurité > Service de localisation.
 
 ## Mode
-Votre garde-robe, vos tenues et leurs photos restent sur votre Mac. Quand vous ouvrez une boutique, son site s'affiche dans l'app : il reçoit votre adresse internet et ce que vous y cherchez, applique ses propres règles et peut déposer des cookies. L'app lit la page affichée seulement quand vous cliquez sur « Ajouter cette pièce » ou « Ajouter la page », pour en reprendre les noms, les prix et les photos. Le fond des photos est retiré sur votre Mac.
+Votre garde-robe, vos tenues et leurs photos restent sur votre Mac. Quand vous ouvrez une boutique, son site s'affiche dans l'app : il reçoit votre adresse internet et ce que vous y cherchez, applique ses propres règles et peut déposer des cookies. L'app lit sur votre Mac la page de la boutique que vous regardez, pour en afficher les articles à côté, avec leurs noms, leurs prix et leurs photos. Elle ne garde que ceux que vous choisissez. Le fond des photos est retiré sur votre Mac.
 
 ## Inspirations
-Openverse ou Wikimedia Commons reçoit les mots que vous cherchez, l'image dont vous voulez voir des semblables et votre adresse internet. Quand vous ouvrez Découvrir, l'app y cherche un thème du jour. Les images que vous gardez et vos tableaux restent sur votre Mac. Pinterest et les autres sites s'ouvrent comme dans un navigateur, avec leurs propres règles et leurs cookies. L'app n'accède pas à votre compte Pinterest et n'en garde que les liens que vous choisissez.
+Si vous avez un profil, le serveur de Daily Control transmet vos mots à Pixabay, sans votre nom ni votre adresse internet. Il garde les mots cherchés et leurs résultats quelques semaines au plus, sans noter qui les a demandés, et compte vos demandes du jour pour respecter les limites. Les images viennent ensuite directement de Pixabay, qui reçoit votre adresse internet. Sinon, Openverse ou Wikimedia Commons reçoit les mots que vous cherchez, l'image dont vous voulez voir des semblables et votre adresse internet. Quand vous ouvrez Découvrir, l'app y cherche un thème du jour. Les images que vous gardez et vos tableaux restent sur votre Mac. Pinterest et les autres sites s'ouvrent comme dans un navigateur, avec leurs propres règles et leurs cookies. L'app n'accède pas à votre compte Pinterest et n'en garde que les liens que vous choisissez.
 
 ## Où manger ?
 Apple (Plans) reçoit votre recherche et la zone de la carte. Un serveur libre de données OpenStreetMap, private.coffee, reçoit le centre de la zone, arrondi à une centaine de mètres, et votre adresse internet. « Autour de moi » demande votre position, seulement si vous cliquez et si vous l'autorisez. Vos régimes et vos adresses gardées restent sur votre Mac.
 
-« Avis Google » ouvre la page Google Maps du restaurant dans l'app : Google applique ses [règles de confidentialité](https://policies.google.com/privacy) et peut déposer des cookies. Si vous ajoutez votre propre clé Google, Google reçoit aussi votre recherche, vos envies, vos régimes, le centre de la zone et votre adresse internet. La clé est enregistrée sur votre Mac, dans un fichier réservé à votre session. Les notes affichées ne sont pas enregistrées.
+« Avis Google » ouvre la page Google Maps du restaurant dans l'app : Google applique ses [règles de confidentialité](https://policies.google.com/privacy) et peut déposer des cookies. Si vous avez un profil, les notes s'affichent en liste : le serveur de Daily Control transmet à Google votre recherche, vos envies, vos régimes et le centre de la zone, arrondi à une centaine de mètres, sans votre nom ni votre adresse internet. Ces recherches ne sont pas enregistrées ; seul leur nombre par jour l'est, pour respecter les limites. Si vous ajoutez votre propre clé Google, Google reçoit aussi votre recherche, vos envies, vos régimes, le centre de la zone et votre adresse internet. La clé est enregistrée sur votre Mac, dans un fichier réservé à votre session. Les notes affichées ne sont pas enregistrées.
 
 ## Spiritualité
 Cet onglet est facultatif. Les horaires de prière sont calculés sur votre Mac. Votre mosquée, vos rappels, votre lecture et vos versets gardés restent dans vos données sur votre Mac : l'app ne propose pas de les partager. Le texte du Coran est fourni avec l'app, et le lire n'envoie rien.
@@ -86,6 +86,8 @@ Quand vous ouvrez cet onglet, l'app demande leurs derniers titres aux journaux a
 
 ## Résultats sportifs
 Quand vous ouvrez Divertissements > Sports, l'app demande les matchs et les classements à OpenLigaDB, football-data.co.uk, openfootball (sur GitHub), EuroLeague, Jolpica ou Wikipédia, selon le sport. Ils reçoivent la compétition demandée et votre adresse internet. football-data.org n'est contacté que si vous ajoutez votre clé personnelle : elle est enregistrée sur votre Mac, dans un fichier réservé à votre session. Les sites officiels s'ouvrent comme dans un navigateur, avec leurs propres règles et leurs cookies. Une recherche de composition s'ouvre sur un moteur de recherche, qui reçoit le nom du match.
+
+Le direct passe par le serveur de Daily Control, qui demande à Highlightly les matchs du jour ou le match ouvert, sans votre nom ni votre adresse internet. Les réponses servent à tout le monde ; votre nombre de demandes du jour est compté. Wikidata reçoit le nom des équipes de football, pour trouver leur entraîneur, et votre adresse internet.
 
 Vos équipes et les matchs ajoutés au calendrier restent sur votre Mac. Vos pronostics aussi, sauf si vous avez un compte du Chat : vos amis les voient alors, avec vos points. Les dates de soldes, d'élections et de jours fériés sont fournies avec l'app.
 
@@ -118,13 +120,13 @@ Certaines fonctions contactent un service extérieur, qui reçoit votre recherch
 - **récitations du Coran :** MP3Quran.net ;
 - **actualités :** les journaux affichés, et geo.api.gouv.fr pour le nom des villes ;
 - **vidéos :** YouTube ;
-- **résultats sportifs :** OpenLigaDB, football-data.co.uk, GitHub (openfootball), EuroLeague, Jolpica et Wikipédia, et football-data.org si vous avez ajouté votre clé ;
+- **résultats sportifs :** OpenLigaDB, football-data.co.uk, GitHub (openfootball), EuroLeague, Jolpica et Wikipédia, football-data.org si vous avez ajouté votre clé, Wikidata pour les entraîneurs et Highlightly pour le direct ;
 - **sites officiels de sport :** le site que vous ouvrez ;
 - **traduction :** DeepL, si vous l'avez choisi ;
 - **prix relevés :** Open Food Facts et Open Prices ;
 - **boutiques en ligne :** le site du magasin que vous ouvrez ;
-- **restaurants :** Apple, private.coffee pour les données OpenStreetMap, et Google si vous ouvrez ses avis ;
-- **images libres :** Openverse et Wikimedia Commons ;
+- **restaurants :** Apple, private.coffee pour les données OpenStreetMap, et Google pour les notes et les avis ;
+- **images libres :** Pixabay, Openverse et Wikimedia Commons ;
 - **boutiques de mode et sites d'inspiration :** le site que vous ouvrez ;
 - **icônes :** Iconify ;
 - **films libres de droits :** Internet Archive, qui reçoit le titre et l'année des films anciens que vous ouvrez ;
