@@ -5,11 +5,11 @@ Dernière mise à jour : 1er janvier 2027
 Daily Control est une app Mac gratuite, faite pour un usage personnel et entre amis. Elle ne contient ni publicité ni mesure d'audience, et vos données ne sont jamais vendues.
 
 ## Ce qui reste sur votre Mac
-Vos tâches, tags, notes, rappels, repas, recettes, listes de courses, magasins, prix notés, articles gardés, dernières traductions, CV, séances de sport, mosquée choisie, rappels de prière, versets gardés, poids, listes de divertissements, playlists, statistiques d'écoute et réglages sont enregistrés sur votre Mac. Ils n'en sortent que si vous choisissez de les partager.
+Vos tâches, tags, notes, rappels, repas, recettes, listes de courses, magasins, prix notés, articles gardés, dernières traductions, CV, séances de sport, mosquée choisie, rappels de prière, versets gardés, poids, listes de divertissements, playlists, statistiques d'écoute, équipes et matchs suivis, pronostics, projets, raccourcis, garde-robe, tenues, tableaux d'inspirations, restaurants gardés, dates affichées et réglages sont enregistrés sur votre Mac. Ils n'en sortent que si vous choisissez de les partager.
 
 Les données de santé que vous importez depuis l'iPhone ou que vous saisissez restent aussi sur votre Mac, dans un fichier réservé à votre session. L'app ne propose pas de les partager et ne les envoie à aucun service. Elles figurent dans le fichier de sauvegarde si vous l'exportez.
 
-**Sauvegarde :** Réglages > Sauvegarde crée un fichier que vous rangez où vous voulez. Vous pouvez le chiffrer avec un mot de passe. Il ne contient ni votre compte et vos messages du Chat, ni vos accès Google, YouTube et Spotify, ni votre clé DeepL.
+**Sauvegarde :** Réglages > Sauvegarde crée un fichier que vous rangez où vous voulez. Vous pouvez le chiffrer avec un mot de passe. Il ne contient ni votre compte et vos messages du Chat, ni vos accès Google, YouTube et Spotify, ni vos clés DeepL, football-data.org et Google (restaurants).
 
 **Copies de sûreté :** l'app garde sur votre Mac les cinq dernières copies de vos données, santé comprise. Effacer vos données de santé dans l'app les retire aussi de ces copies.
 
@@ -38,6 +38,8 @@ Si vous connectez votre compte Google, l'app demande l'autorisation de **voir et
 
 Les échanges se font directement entre votre Mac et Google. Rien ne passe par un serveur de Daily Control et rien n'est transmis à quelqu'un d'autre. Vos abonnements et vos vidéos sont relus à chaque ouverture et ne sont pas enregistrés par l'app. Seul l'accès est enregistré sur votre Mac, dans un fichier réservé à votre session. L'utilisation de ces informations respecte aussi les exigences d'utilisation limitée citées plus haut.
 
+**Statistiques :** l'app note sur votre Mac les vidéos que vous regardez dans Daily Control, leur chaîne et la durée. Ces statistiques ne sont envoyées nulle part, et vous pouvez les effacer.
+
 **Pour retirer l'accès :** dans l'app, ouvrez Divertissements > YouTube et choisissez « Se déconnecter » : l'accès enregistré sur votre Mac est effacé. Vous pouvez aussi le retirer depuis la [page de sécurité de Google](https://security.google.com/settings/security/permissions).
 
 ## Traducteur
@@ -61,6 +63,17 @@ Ce lien est facultatif. L'app commande l'app Spotify de votre Mac si vous le dem
 ## Météo
 La météo vient d'Open-Meteo, qui reçoit le nom des villes que vous cherchez et les coordonnées de celles que vous suivez. Si vous autorisez la localisation, votre position est arrondie à un kilomètre environ avant d'être envoyée à Open-Meteo. Apple reçoit cette position pour trouver le nom du lieu. La localisation est facultative, et se retire dans Réglages Système > Confidentialité et sécurité > Service de localisation.
 
+## Mode
+Votre garde-robe, vos tenues et leurs photos restent sur votre Mac. Quand vous ouvrez une boutique, son site s'affiche dans l'app : il reçoit votre adresse internet et ce que vous y cherchez, applique ses propres règles et peut déposer des cookies. L'app lit la page affichée seulement quand vous cliquez sur « Ajouter cette pièce » ou « Ajouter la page », pour en reprendre les noms, les prix et les photos. Le fond des photos est retiré sur votre Mac.
+
+## Inspirations
+Openverse ou Wikimedia Commons reçoit les mots que vous cherchez, l'image dont vous voulez voir des semblables et votre adresse internet. Quand vous ouvrez Découvrir, l'app y cherche un thème du jour. Les images que vous gardez et vos tableaux restent sur votre Mac. Pinterest et les autres sites s'ouvrent comme dans un navigateur, avec leurs propres règles et leurs cookies. L'app n'accède pas à votre compte Pinterest et n'en garde que les liens que vous choisissez.
+
+## Où manger ?
+Apple (Plans) reçoit votre recherche et la zone de la carte. Un serveur libre de données OpenStreetMap, private.coffee, reçoit le centre de la zone, arrondi à une centaine de mètres, et votre adresse internet. « Autour de moi » demande votre position, seulement si vous cliquez et si vous l'autorisez. Vos régimes et vos adresses gardées restent sur votre Mac.
+
+« Avis Google » ouvre la page Google Maps du restaurant dans l'app : Google applique ses [règles de confidentialité](https://policies.google.com/privacy) et peut déposer des cookies. Si vous ajoutez votre propre clé Google, Google reçoit aussi votre recherche, vos envies, vos régimes, le centre de la zone et votre adresse internet. La clé est enregistrée sur votre Mac, dans un fichier réservé à votre session. Les notes affichées ne sont pas enregistrées.
+
 ## Spiritualité
 Cet onglet est facultatif. Les horaires de prière sont calculés sur votre Mac. Votre mosquée, vos rappels, votre lecture et vos versets gardés restent dans vos données sur votre Mac : l'app ne propose pas de les partager. Le texte du Coran est fourni avec l'app, et le lire n'envoie rien.
 
@@ -71,13 +84,22 @@ Le calendrier de mosquée que vous déposez (PDF, photo ou texte) est lu sur vot
 ## Actualités
 Quand vous ouvrez cet onglet, l'app demande leurs derniers titres aux journaux affichés, qui reçoivent votre adresse internet, et télécharge les images des articles. Un journal masqué n'est pas contacté. Votre recherche de mots reste sur votre Mac. Si vous choisissez une ville ou un département, France 3 Régions ou La 1ère sait lequel est demandé, et le service public geo.api.gouv.fr reçoit le nom que vous tapez. Un article ouvert affiche dans l'app la page du journal, qui applique ses propres règles et peut déposer des cookies. La lecture simple met en forme, sur votre Mac, le texte que cette page affiche. Vos favoris et vos articles à lire plus tard restent sur votre Mac. Vos choix de thèmes, de lieu et de journaux restent sur votre Mac.
 
+## Résultats sportifs
+Quand vous ouvrez Divertissements > Sports, l'app demande les matchs et les classements à OpenLigaDB, football-data.co.uk, openfootball (sur GitHub), EuroLeague, Jolpica ou Wikipédia, selon le sport. Ils reçoivent la compétition demandée et votre adresse internet. football-data.org n'est contacté que si vous ajoutez votre clé personnelle : elle est enregistrée sur votre Mac, dans un fichier réservé à votre session. Les sites officiels s'ouvrent comme dans un navigateur, avec leurs propres règles et leurs cookies. Une recherche de composition s'ouvre sur un moteur de recherche, qui reçoit le nom du match.
+
+Vos équipes et les matchs ajoutés au calendrier restent sur votre Mac. Vos pronostics aussi, sauf si vous avez un compte du Chat : vos amis les voient alors, avec vos points. Les dates de soldes, d'élections et de jours fériés sont fournies avec l'app.
+
 ## Chat, amis et partages
 Le compte du Chat est facultatif. Il ne demande ni e-mail ni téléphone. Il utilise un serveur hébergé par Supabase :
 
 - les messages et les fichiers sont chiffrés sur votre Mac avant l'envoi : le serveur ne peut pas les lire ;
 - le serveur voit votre nom d'utilisateur, votre avatar ou photo, vos amis, vos groupes et l'heure des messages ;
-- un film, un livre ou un morceau envoyé dans une conversation est chiffré comme un message, tout comme la météo, une réponse ou une réaction ;
-- les partages, les commentaires et votre statut **ne sont pas chiffrés**. Vos partages et votre statut sont visibles de vos amis. Un commentaire est visible de l'auteur du partage et de tous ses amis.
+- un film, un livre, un morceau, une vidéo, un article, un match ou une liste de courses envoyés dans une conversation sont chiffrés comme un message, tout comme la météo, une réponse ou une réaction ;
+- les projets partagés sont chiffrés comme les messages. Tous les participants voient le contenu, les noms des autres participants et l'historique des modifications depuis le début du partage. Si deux participants ne sont pas amis, l'app d'un ami commun leur transmet les changements. Retirer quelqu'un arrête les envois, mais il garde la copie déjà reçue ;
+- les partages, les commentaires, vos pronostics et votre statut **ne sont pas chiffrés**. Vos partages et votre statut sont visibles de vos amis. Un commentaire est visible de l'auteur du partage et de tous ses amis ;
+- vous pouvez aussi montrer sur votre profil une vidéo, une chaîne, un article, un match, une sourate, une mosquée, une traduction, une entreprise ou votre liste de courses. Rien n'est montré sans votre choix. Une liste de courses montrée se met à jour tant que vous ne la retirez pas.
+
+Pour vous signaler les nouveautés et remplir le centre de notifications, l'app garde sur votre Mac la liste de ce que vos amis montraient la dernière fois.
 
 Vous pouvez retirer un partage, un commentaire ou votre statut à tout moment. Vous pouvez aussi supprimer votre compte depuis votre profil dans l'app.
 
@@ -96,9 +118,14 @@ Certaines fonctions contactent un service extérieur, qui reçoit votre recherch
 - **récitations du Coran :** MP3Quran.net ;
 - **actualités :** les journaux affichés, et geo.api.gouv.fr pour le nom des villes ;
 - **vidéos :** YouTube ;
+- **résultats sportifs :** OpenLigaDB, football-data.co.uk, GitHub (openfootball), EuroLeague, Jolpica et Wikipédia, et football-data.org si vous avez ajouté votre clé ;
+- **sites officiels de sport :** le site que vous ouvrez ;
 - **traduction :** DeepL, si vous l'avez choisi ;
 - **prix relevés :** Open Food Facts et Open Prices ;
 - **boutiques en ligne :** le site du magasin que vous ouvrez ;
+- **restaurants :** Apple, private.coffee pour les données OpenStreetMap, et Google si vous ouvrez ses avis ;
+- **images libres :** Openverse et Wikimedia Commons ;
+- **boutiques de mode et sites d'inspiration :** le site que vous ouvrez ;
 - **icônes :** Iconify ;
 - **films libres de droits :** Internet Archive, qui reçoit le titre et l'année des films anciens que vous ouvrez ;
 - **sites ouverts dans l'app :** Arte, France TV, Plex et les autres plateformes appliquent leurs propres règles, comme dans un navigateur ;
