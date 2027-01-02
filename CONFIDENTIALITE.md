@@ -1,17 +1,19 @@
 # Règles de confidentialité de Daily Control
 
-Dernière mise à jour : 1er janvier 2027
+Dernière mise à jour : 2 janvier 2027
 
 Daily Control est une app Mac gratuite, faite pour un usage personnel et entre amis. Elle ne contient ni publicité ni mesure d'audience, et vos données ne sont jamais vendues.
 
 ## Ce qui reste sur votre Mac
-Vos tâches, tags, notes, rappels, repas, recettes, listes de courses, magasins, prix notés, articles gardés, dernières traductions, CV, séances de sport, mosquée choisie, rappels de prière, versets gardés, poids, listes de divertissements, playlists, statistiques d'écoute, équipes et matchs suivis, pronostics, projets, raccourcis, garde-robe, tenues, tableaux d'inspirations, restaurants gardés, dates affichées et réglages sont enregistrés sur votre Mac. Ils n'en sortent que si vous choisissez de les partager.
+Vos tâches, tags, notes, rappels, repas, recettes, listes de courses, magasins, prix notés, articles gardés, dernières traductions, CV, séances de sport, mosquée choisie, rappels de prière, versets gardés, poids, listes de divertissements, playlists, statistiques d'écoute, équipes et matchs suivis, pronostics, projets, raccourcis, parties et records des jeux, garde-robe, tenues, tableaux d'inspirations, restaurants gardés, dates affichées et réglages sont enregistrés sur votre Mac. Ils n'en sortent que si vous choisissez de les partager.
 
 Les données de santé que vous importez depuis l'iPhone ou que vous saisissez restent aussi sur votre Mac, dans un fichier réservé à votre session. L'app ne propose pas de les partager et ne les envoie à aucun service. Elles figurent dans le fichier de sauvegarde si vous l'exportez.
 
-**Sauvegarde :** Réglages > Sauvegarde crée un fichier que vous rangez où vous voulez. Vous pouvez le chiffrer avec un mot de passe. Il ne contient ni votre compte et vos messages du Chat, ni vos accès Google, YouTube et Spotify, ni vos clés DeepL, football-data.org et Google (restaurants).
+**Sauvegarde :** Réglages > Sauvegarde crée un fichier que vous rangez où vous voulez. Vous pouvez le chiffrer avec un mot de passe. Il ne contient ni votre compte et vos messages du Chat, ni vos accès Google, YouTube, Spotify, Plex et à vos plateformes, ni vos clés DeepL, football-data.org et Google (restaurants).
 
 **Copies de sûreté :** l'app garde sur votre Mac les cinq dernières copies de vos données, santé comprise. Effacer vos données de santé dans l'app les retire aussi de ces copies.
+
+**Coffre-fort :** les fichiers que vous y ajoutez sont chiffrés sur votre Mac (AES-256), avec leur nom et leur vignette. Le mot de passe n'est enregistré nulle part : si vous l'oubliez, personne ne peut rouvrir le coffre. Rien n'est envoyé. L'app peut lire les photos et vidéos que vous choisissez dans l'app Photos, et seulement celles-là. Le coffre n'est ni dans la sauvegarde, ni dans les copies de sûreté. Les originaux et les copies que vous exportez ne sont pas protégés.
 
 L'onglet Moniteur lit l'activité du Mac (processeur, mémoire, programmes, batterie, températures). Ces mesures ne sont envoyées nulle part. L'historique du presse-papiers est désactivé au départ : si vous l'activez, il reste en mémoire et disparaît à la fermeture de l'app. Le texte lu sur l'écran est reconnu sur votre Mac. Le nettoyage, la mesure de l'espace disque et les outils PDF travaillent aussi sur votre Mac, sans rien envoyer.
 
@@ -47,6 +49,9 @@ Avec « Mac », la traduction se fait par macOS, sur votre ordinateur. Apple fou
 
 Avec « DeepL », les textes à traduire sont envoyés à DeepL avec votre clé personnelle, et seulement quand vous demandez une traduction. DeepL applique ses [propres règles](https://www.deepl.com/fr/privacy) : n'y mettez pas d'informations sensibles. La clé est enregistrée sur votre Mac, dans un fichier réservé à votre session. Vos dernières traductions restent sur votre Mac ; vous pouvez les effacer ou ne pas les garder.
 
+## VPN
+Cet outil est facultatif. L'app lit sur votre Mac la liste des VPN installés et leur état, et demande à macOS de les activer ou de les couper quand vous cliquez. Elle ne voit ni votre compte ni votre trafic, et ne fournit pas de VPN. Une fois activé, le fournisseur du VPN fait passer vos connexions par ses serveurs et applique ses propres règles. Les pages de Proton VPN et de WireGuard s'ouvrent dans votre navigateur ou dans l'App Store.
+
 ## Courses et magasins
 Vos magasins, vos listes et les prix que vous notez restent sur votre Mac. Quand vous ouvrez le prix d'un article, l'app demande à Open Food Facts et Open Prices les prix relevés pour cette sorte de produit : ils reçoivent cette catégorie et votre adresse internet.
 
@@ -67,7 +72,30 @@ La météo vient d'Open-Meteo, qui reçoit le nom des villes que vous cherchez e
 Votre garde-robe, vos tenues et leurs photos restent sur votre Mac. Quand vous ouvrez une boutique, son site s'affiche dans l'app : il reçoit votre adresse internet et ce que vous y cherchez, applique ses propres règles et peut déposer des cookies. L'app lit sur votre Mac la page de la boutique que vous regardez, pour en afficher les articles à côté, avec leurs noms, leurs prix et leurs photos. Elle ne garde que ceux que vous choisissez. Le fond des photos est retiré sur votre Mac.
 
 ## Inspirations
-Si vous avez un profil, le serveur de Daily Control transmet vos mots à Pixabay, sans votre nom ni votre adresse internet. Il garde les mots cherchés et leurs résultats quelques semaines au plus, sans noter qui les a demandés, et compte vos demandes du jour pour respecter les limites. Les images viennent ensuite directement de Pixabay, qui reçoit votre adresse internet. Sinon, Openverse ou Wikimedia Commons reçoit les mots que vous cherchez, l'image dont vous voulez voir des semblables et votre adresse internet. Quand vous ouvrez Découvrir, l'app y cherche un thème du jour. Les images que vous gardez et vos tableaux restent sur votre Mac. Pinterest et les autres sites s'ouvrent comme dans un navigateur, avec leurs propres règles et leurs cookies. L'app n'accède pas à votre compte Pinterest et n'en garde que les liens que vous choisissez.
+Si vous avez un profil, le serveur de Daily Control transmet vos mots à Pixabay, sans votre nom ni votre adresse internet. Il garde les mots cherchés et leurs résultats quelques semaines au plus, sans noter qui les a demandés, et compte vos demandes du jour pour respecter les limites. Les images viennent ensuite directement de Pixabay, qui reçoit votre adresse internet. Sinon, Openverse ou Wikimedia Commons reçoit les mots que vous cherchez, l'image dont vous voulez voir des semblables et votre adresse internet. Quand vous ouvrez Découvrir, l'app y cherche un thème du jour. Les images que vous gardez et vos tableaux restent sur votre Mac. Une photo que vous importez y est analysée et n'est envoyée à personne : seuls quelques mots reconnus dessus et sa couleur principale servent à la recherche. Pinterest et les autres sites s'ouvrent comme dans un navigateur, avec leurs propres règles et leurs cookies. L'app n'accède pas à votre compte Pinterest et n'en garde que les liens que vous choisissez.
+
+## Plateformes (Netflix, Prime Video, Canal+…)
+Cet onglet est facultatif. Vous vous connectez sur le site de la plateforme, ouvert dans une fenêtre de l'app : Daily Control ne lit ni votre identifiant, ni votre mot de passe, ni votre profil. Les cookies de connexion restent sur votre Mac, dans un espace séparé pour chaque compte. L'app garde aussi la liste des plateformes reliées et des 20 derniers titres lancés. Rien de tout cela n'est dans les sauvegardes.
+
+**Reprise et historique :** pendant la lecture, l'app lit sur la page le nom du film ou de l'épisode et la minute en cours, pour vous proposer de reprendre. Cet historique, Plex compris, reste sur votre Mac et n'est envoyé nulle part. Vous pouvez en retirer un titre ou tout effacer dans Divertissements > Plateformes > Historique. Pour retrouver l'affiche, TMDB reçoit le nom du titre et votre adresse internet.
+
+La plateforme sait ce que vous regardez, comme dans un navigateur, et applique ses propres règles. Pour afficher son catalogue, l'app interroge TMDB, qui reçoit vos recherches et les plateformes choisies, mais pas votre compte.
+
+**Pour retirer l'accès :** Divertissements > Plateformes > Gérer > « Délier ». Les cookies de ce compte sont effacés de votre Mac.
+
+## Plex
+Cet onglet est facultatif. Vous vous connectez sur la page de Plex, dans votre navigateur : l'app ne voit pas votre mot de passe. Vous choisissez ensuite un profil et un serveur sur une page ouverte dans votre navigateur et servie par votre Mac, inaccessible depuis internet. Si un profil est protégé, son code est envoyé à Plex et n'est pas conservé. L'accès du compte, celui du profil et le serveur choisi sont enregistrés sur votre Mac, dans un fichier réservé à votre session. La liste de vos films et séries est enregistrée à côté. Tant que l'app est ouverte, elle reste en contact avec ce serveur pour afficher les nouveautés sans attendre. Rien de tout cela n'est dans les sauvegardes.
+
+Les échanges se font directement entre votre Mac, Plex et le serveur Plex que vous utilisez, le vôtre ou celui d'un ami. Plex et ce serveur savent ce que vous regardez et où vous en êtes, comme avec leurs propres apps. Rien ne passe par un serveur de Daily Control. Plex applique ses [règles de confidentialité](https://www.plex.tv/about/privacy-legal/).
+
+**Pour retirer l'accès :** dans l'app, ouvrez Divertissements > Plateformes > Gérer et choisissez « Délier » à côté de Plex, ou passez par Réglages > Intégrations : l'accès, le profil, le serveur choisi et la liste sont effacés de votre Mac. Vous pouvez aussi retirer l'appareil « Daily Control » dans les réglages de votre compte Plex.
+
+## Voyages
+Vos voyages restent sur votre Mac. Une proposition n'est envoyée à personne tant que vous ne la soumettez pas. Un voyage partagé est chiffré comme un projet partagé : ses participants voient le contenu, les votes et l'historique.
+
+Les photos et les lieux à visiter viennent de Wikipédia et de Wikimedia Commons, qui reçoivent la destination consultée et votre adresse internet. Les cours des monnaies viennent de Frankfurter, qui ne reçoit que votre adresse internet. Apple (Plans) reçoit le nom des lieux à placer sur la carte et les étapes de votre parcours, pour calculer les trajets.
+
+Les sites de vols, d'hôtels, de voitures et d'activités s'ouvrent dans l'app, seulement quand vous cliquez. Ils reçoivent votre recherche (villes ou aéroports, dates et nombre de voyageurs) et votre adresse internet, et peuvent déposer des cookies. L'app lit sur votre Mac la page affichée pour en présenter les offres en liste, et ne garde que celles que vous ajoutez. « Google Maps » reçoit les étapes du parcours. Ces sites appliquent leurs propres règles. L'app ne réserve et ne paie rien. Une image choisie sur votre Mac comme couverture n'est envoyée, chiffrée, qu'aux participants d'un voyage partagé.
 
 ## Où manger ?
 Apple (Plans) reçoit votre recherche et la zone de la carte. Un serveur libre de données OpenStreetMap, private.coffee, reçoit le centre de la zone, arrondi à une centaine de mètres, et votre adresse internet. « Autour de moi » demande votre position, seulement si vous cliquez et si vous l'autorisez. Vos régimes et vos adresses gardées restent sur votre Mac.
@@ -87,7 +115,7 @@ Quand vous ouvrez cet onglet, l'app demande leurs derniers titres aux journaux a
 ## Résultats sportifs
 Quand vous ouvrez Divertissements > Sports, l'app demande les matchs et les classements à OpenLigaDB, football-data.co.uk, openfootball (sur GitHub), EuroLeague, Jolpica ou Wikipédia, selon le sport. Ils reçoivent la compétition demandée et votre adresse internet. football-data.org n'est contacté que si vous ajoutez votre clé personnelle : elle est enregistrée sur votre Mac, dans un fichier réservé à votre session. Les sites officiels s'ouvrent comme dans un navigateur, avec leurs propres règles et leurs cookies. Une recherche de composition s'ouvre sur un moteur de recherche, qui reçoit le nom du match.
 
-Le direct passe par le serveur de Daily Control, qui demande à Highlightly les matchs du jour ou le match ouvert, sans votre nom ni votre adresse internet. Les réponses servent à tout le monde ; votre nombre de demandes du jour est compté. Wikidata reçoit le nom des équipes de football, pour trouver leur entraîneur, et votre adresse internet.
+Le direct passe par le serveur de Daily Control, qui demande à Highlightly les matchs du jour ou le match ouvert, y compris pour afficher les scores en cours dans la liste, sans votre nom ni votre adresse internet. Les réponses servent à tout le monde ; votre nombre de demandes du jour est compté. Wikidata reçoit le nom des équipes de football, pour trouver leur entraîneur, et votre adresse internet.
 
 Vos équipes et les matchs ajoutés au calendrier restent sur votre Mac. Vos pronostics aussi, sauf si vous avez un compte du Chat : vos amis les voient alors, avec vos points. Les dates de soldes, d'élections et de jours fériés sont fournies avec l'app.
 
@@ -97,13 +125,15 @@ Le compte du Chat est facultatif. Il ne demande ni e-mail ni téléphone. Il uti
 - les messages et les fichiers sont chiffrés sur votre Mac avant l'envoi : le serveur ne peut pas les lire ;
 - le serveur voit votre nom d'utilisateur, votre avatar ou photo, vos amis, vos groupes et l'heure des messages ;
 - un film, un livre, un morceau, une vidéo, un article, un match ou une liste de courses envoyés dans une conversation sont chiffrés comme un message, tout comme la météo, une réponse ou une réaction ;
+- le fond choisi pour une conversation, votre propre image comprise, les sons de la soundbox et les coups des parties entre amis sont chiffrés comme un message. Les participants les reçoivent. Votre soundbox reste sur votre Mac : seuls les sons que vous envoyez en sortent ;
+- le mot de passe d'une conversation cache son contenu dans l'app, sur ce Mac seulement. Il n'ajoute pas de chiffrement aux fichiers de votre Mac. Seule son empreinte est enregistrée, et le mot de passe de votre Mac permet de le retirer ;
 - les projets partagés sont chiffrés comme les messages. Tous les participants voient le contenu, les noms des autres participants et l'historique des modifications depuis le début du partage. Si deux participants ne sont pas amis, l'app d'un ami commun leur transmet les changements. Retirer quelqu'un arrête les envois, mais il garde la copie déjà reçue ;
-- les partages, les commentaires, vos pronostics et votre statut **ne sont pas chiffrés**. Vos partages et votre statut sont visibles de vos amis. Un commentaire est visible de l'auteur du partage et de tous ses amis ;
+- les partages, les commentaires, vos pronostics et votre statut **ne sont pas chiffrés**. Vos partages et votre statut sont visibles de vos amis. Un « J'aime » sur le statut d'un ami est envoyé sous forme d'empreinte, sans le texte du statut ni le nom de son auteur : tous vos amis la reçoivent, et l'app s'en sert pour dire à l'auteur que vous l'aimez. Un commentaire est visible de l'auteur du partage et de tous ses amis ;
 - vous pouvez aussi montrer sur votre profil une vidéo, une chaîne, un article, un match, une sourate, une mosquée, une traduction, une entreprise ou votre liste de courses. Rien n'est montré sans votre choix. Une liste de courses montrée se met à jour tant que vous ne la retirez pas.
 
 Pour vous signaler les nouveautés et remplir le centre de notifications, l'app garde sur votre Mac la liste de ce que vos amis montraient la dernière fois.
 
-Vous pouvez retirer un partage, un commentaire ou votre statut à tout moment. Vous pouvez aussi supprimer votre compte depuis votre profil dans l'app.
+Vous pouvez retirer un partage, un commentaire, un « J'aime » ou votre statut à tout moment. Vous pouvez aussi supprimer votre compte depuis votre profil dans l'app.
 
 ## Autres services
 Certaines fonctions contactent un service extérieur, qui reçoit votre recherche et votre adresse internet :
@@ -120,12 +150,14 @@ Certaines fonctions contactent un service extérieur, qui reçoit votre recherch
 - **récitations du Coran :** MP3Quran.net ;
 - **actualités :** les journaux affichés, et geo.api.gouv.fr pour le nom des villes ;
 - **vidéos :** YouTube ;
+- **films et séries de votre serveur :** Plex, si vous avez connecté votre compte ;
 - **résultats sportifs :** OpenLigaDB, football-data.co.uk, GitHub (openfootball), EuroLeague, Jolpica et Wikipédia, football-data.org si vous avez ajouté votre clé, Wikidata pour les entraîneurs et Highlightly pour le direct ;
 - **sites officiels de sport :** le site que vous ouvrez ;
 - **traduction :** DeepL, si vous l'avez choisi ;
 - **prix relevés :** Open Food Facts et Open Prices ;
 - **boutiques en ligne :** le site du magasin que vous ouvrez ;
 - **restaurants :** Apple, private.coffee pour les données OpenStreetMap, et Google pour les notes et les avis ;
+- **voyages :** Wikipédia, Wikimedia Commons, Frankfurter et Apple, puis les sites de voyage que vous ouvrez ;
 - **images libres :** Pixabay, Openverse et Wikimedia Commons ;
 - **boutiques de mode et sites d'inspiration :** le site que vous ouvrez ;
 - **icônes :** Iconify ;
